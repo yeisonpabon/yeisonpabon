@@ -1,4 +1,4 @@
-## Hola, soy Yeison Villegas 👋
+## Hola, soy Yeison Villegas 
 Desarrollador de software en formación en la Universidad del Valle (Colombia). Me interesan el machine learning, la automatización con IA y el desarrollo web y móvil.
 
 **Stack:** Python · JavaScript · React · Tailwind CSS · Flutter/Dart · SQL
@@ -10,6 +10,6 @@ Desarrollador de software en formación en la Universidad del Valle (Colombia). 
 - **[MADEARTE](https://github.com/yeisonpabon/MADEARTE)**: prototipo web en React y Tailwind para una marca de muebles artesanales.
 - **[Visión Asistente](https://github.com/yeisonpabon/visionasistente)**: asistente por voz en Flutter.
 
-📫 [LinkedIn](https://www.linkedin.com/in/yeison-andres-villegas-pabon-01b755366/)
+ [LinkedIn](https://www.linkedin.com/in/yeison-andres-villegas-pabon-01b755366/)
 
 
